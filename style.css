@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: cadetblue;
+    padding: 20px;
+   display: flex;
+   gap: 10px;
+   align-items: flex-start;
+   flex-wrap: wrap;
+}
+
+.cards{
+    /* height: 350px; */
+    width: 280px;
+    background-color:  white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.cards img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+
+
+}
+
+.cards h3{
+    font-size: 26px;
+    white-space: nowrap;
+}
+
+.cards h4{
+    font-size: 20px;
+    margin-top: 10px;
+    color: crimson;
+    margin-top: 10px;
+  
+}
+
+.cards p{
+    font-size: 13px;
+}
